@@ -777,7 +777,7 @@
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>https://webapps.neptoonwealth.com/lifecycle/</string>
+			<string>https://lifecycle.neptoonwealth.com/</string>
 		</dict>
 	</array>
 	<key>PayloadDescription</key>

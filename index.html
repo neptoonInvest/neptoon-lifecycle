@@ -29,7 +29,7 @@
       content="Neptoon Life Cycle"/>
 
 <link rel="canonical"
-      href="https://webapps.neptoonwealth.com/lifecycle/"/>
+      href="https://lifecycle.neptoonwealth.com/"/>
 
 
 <!-- =========================================
@@ -49,7 +49,7 @@
       content="Hvornår kan du opnå økonomisk frihed? Én sammenhængende økonomisk model for din formue, pension, opsparing, forbrug og arv."/>
 
 <meta property="og:url"
-      content="https://webapps.neptoonwealth.com/lifecycle/"/>
+      content="https://lifecycle.neptoonwealth.com/"/>
 
 <meta property="og:locale"
       content="da_DK"/>
@@ -66,9 +66,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "@id": "https://webapps.neptoonwealth.com/lifecycle/#app",
+  "@id": "https://lifecycle.neptoonwealth.com/#app",
   "name": "Neptoon Life Cycle",
-  "url": "https://webapps.neptoonwealth.com/lifecycle/",
+  "url": "https://lifecycle.neptoonwealth.com/",
   "description": "Økonomisk livscyklusmodel til beregning af økonomisk frihed, formue, pension, opsparing, forbrug og arv.",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "Any",
@@ -54976,7 +54976,7 @@ async function requestLifeCyclePasswordReset(){
   try{
 
     const {error} = await supabaseClient.auth.resetPasswordForEmail(email,{
-      redirectTo:"https://webapps.neptoonwealth.com/lifecycle/"
+      redirectTo:"https://lifecycle.neptoonwealth.com/"
     });
 
     if(error) throw error;
@@ -55320,7 +55320,7 @@ async function submitLifeCycleAccount(event){
     password,
     options:{
       emailRedirectTo:
-        "https://webapps.neptoonwealth.com/lifecycle/"
+        "https://lifecycle.neptoonwealth.com/"
     }
   });
 
