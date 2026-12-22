@@ -1,0 +1,39 @@
+name: Neptoon SEO Knowledge
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-knowledge:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run SEO publication engine
+        run: node scripts/generate_knowledge.mjs
+
+      - name: Commit generated SEO pages
+        run: |
+          git config user.name "Neptoon SEO Bot"
+          git config user.email "seo@neptoonwealth.com"
+
+          git add knowledge/
+          git add sitemap.xml
+
+          if git diff --cached --quiet; then
+            echo "No SEO changes detected"
+          else
+            git commit -m "Publish Neptoon knowledge platform"
+            git push
+          fi
